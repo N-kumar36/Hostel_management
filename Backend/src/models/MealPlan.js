@@ -6,6 +6,7 @@ const mealPlanSchema = new mongoose.Schema({
     ref: "Hostel", 
     required: true 
   },
+  
   planType: { 
     type: String, 
     enum: ["30 meals", "60 meals", "60 veg meals"], 
